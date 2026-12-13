@@ -1,0 +1,65 @@
+{
+  "deployer": "0x48f184B730989c9aB1373a795876E03fB4a30974",
+  "network": "GenLayer Studio (chain 61999)",
+  "txs": {
+    "deploy": "0xa5a6b12b0d6206a99acfc95793bfee469ebb80150716bc3895995a5ed9d5a02b",
+    "create_draw": "0x7e583196e01fe5f0400f9352955442f9fa47147ae5b88662bbbc280887bcc6a7",
+    "submit_entry": "0xf92054905e69127d4fdb386f01654edd43a92b1be8d54b7fad715771594ff013",
+    "adjudicate_entry": "0x26abcbf01c85a93f702ed148ad150885ed8fc8657d342ac749c12994c971dd02",
+    "pick_winner": "0xe84ebe1bbf412b8e975783a82dd8b5b890fef6e3858ed2c11f4ef89475d4cbe1"
+  },
+  "contract_address": "0x14416EfcfDDcF687341A540bA0FEEB5148424093",
+  "entries": [
+    {
+      "confidence": "high",
+      "draw_id": "draw-1",
+      "entrant": "0x48f184B730989c9aB1373a795876E03fB4a30974",
+      "evidence_url": "https://example.com/",
+      "handle": "@alice_builds",
+      "id": "entry-1",
+      "proof_text": "I follow @GenLayer. My comment: \"Fair draws for everyone! #FairDraw\" \u2014 posted by @alice_builds.",
+      "status": "eligible",
+      "verdict_reason": "The proof states the entrant follows @GenLayer, quotes a comment containing the exact #FairDraw hashtag, and attributes that comment to @alice_builds. The evidence page was successfully fetched, satisfying the live public evidence-page rule."
+    },
+    {
+      "confidence": "high",
+      "draw_id": "draw-1",
+      "entrant": "0x48f184B730989c9aB1373a795876E03fB4a30974",
+      "evidence_url": "https://example.com/",
+      "handle": "@bob_bots",
+      "id": "entry-2",
+      "proof_text": "gm gm nice project ser, check my profile for more giveaways",
+      "status": "ineligible",
+      "verdict_reason": "Rule 1 is not demonstrated because the proof does not state that the entrant follows @GenLayer; rules 2 and 3 fail because it neither quotes a comment containing the exact hashtag #FairDraw nor attributes a comment to @bob_bots. Rule 4 is satisfied because the evidence page content was successfully fetched, but all rules must be demonstrated."
+    },
+    {
+      "confidence": "high",
+      "draw_id": "draw-1",
+      "entrant": "0x48f184B730989c9aB1373a795876E03fB4a30974",
+      "evidence_url": "https://example.com/",
+      "handle": "@carol_codes",
+      "id": "entry-3",
+      "proof_text": "Following @GenLayer since day one. Comment by @carol_codes: \"Transparent giveaways finally #FairDraw\"",
+      "status": "eligible",
+      "verdict_reason": "The proof says 'Following @GenLayer since day one' (rule 1), quotes the comment 'Transparent giveaways finally #FairDraw' with the exact hashtag (rule 2), and attributes it to @carol_codes (rule 3). The evidence page content was fetched successfully, so it is live and public (rule 4). The rules do not require the page to repeat the handle."
+    }
+  ],
+  "draw": {
+    "deadline": "2026-12-21",
+    "eligible_entry_ids": [
+      "entry-1",
+      "entry-3"
+    ],
+    "host": "0x48f184B730989c9aB1373a795876E03fB4a30974",
+    "id": "draw-1",
+    "prize": "100 GEN (testnet) + FairDraw OG badge",
+    "revealed_seed": "fairdraw-demo-seed-1797195043",
+    "rules": "Entrant must (1) state in the proof that they follow @GenLayer, (2) quote their comment containing the exact hashtag #FairDraw, (3) attribute the comment to their own handle in the proof, and (4) link a live public evidence page.",
+    "seed_commitment": "49330c32cb58132291f1e905d98814d0996347e0f19893fa0f0a3d62cf4a4db1",
+    "status": "drawn",
+    "title": "FairDraw Launch Giveaway",
+    "winner_entry_id": "entry-1",
+    "winner_handle": "@alice_builds"
+  },
+  "seed": "fairdraw-demo-seed-1797195043"
+}
