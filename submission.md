@@ -49,9 +49,9 @@ prompt-injection-hardened evidence handling, on-chain verdict reasons.
 
 ## Links (fill at submission)
 
-- Live demo: _TBD (static build in `frontend/dist`, deploy to stable host)_
-- GitHub: _TBD (github.com/nirvana20204/fairdraw)_
-- Demo video (45s): _TBD (storyboard in `demo-script.md`)_
+- Live demo: https://nirvana20204.github.io/fairdraw/
+- GitHub: https://github.com/nirvana20204/fairdraw
+- Demo video (45s): https://github.com/nirvana20204/fairdraw/blob/main/assets/demo-45s.mp4
 
 ## Proof of work
 

@@ -1,4 +1,6 @@
-# FairDraw — AI-verified giveaways on GenLayer
+# FairDraw
+
+**Live demo:** https://nirvana20204.github.io/fairdraw/ · **Demo video (45s):** https://github.com/nirvana20204/fairdraw/blob/main/assets/demo-45s.mp4 · **Contract (GenLayer Studio):** `0x14416EfcfDDcF687341A540bA0FEEB5148424093` — AI-verified giveaways on GenLayer
 
 ![FairDraw cover](assets/cover.png)
 
